@@ -1,0 +1,13 @@
+### Example main config
+
+```
+item-price-move: pixelmon:rare_candy # The item that will be used as payment.
+hm-move: true # Will it be possible to set up this type of attack?
+egg-move: true # Will it be possible to set up this type of attack?
+level-move-price: 16 # Number of items per attack type.
+tm-tr-move-price: 16 # Number of items per attack type.
+hm-move-price: 32 # Number of items per attack type.
+tutor-move-price: 16 # Number of items per attack type.
+transfer-move-price: 16 # Number of items per attack type.
+egg-move-price: 32 # Number of items per attack type.
+```
