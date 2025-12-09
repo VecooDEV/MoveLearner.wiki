@@ -55,13 +55,27 @@ price-item-lore: 'Price: %amount% rare candy'
 price-currency-lore: 'Price: %amount% pokedollars'
 price-free-lore: 'Price: free'
 information-name: 'Information:'
-information-lore: In this menu you can select a Pokemon that will be equipped with
-    any move available to it of your choice.
+information-lore: In this menu you can select a Pokemon that will be equipped with any move available to it of your choice.
 filter-name: Filter
 filter-symbol: '&7» '
 search-name: Search
 search-lore: Left click - search \nRight click - reset
 search-accept-dialogue: Accept
-search-lore-dialogue: Enter the first letters or the name of the move to search. Search
-    does not support translatable names.
+search-lore-dialogue: Enter the first letters or the name of the move to search. Search does not support translatable names.
+```
+
+### Example locale config
+
+```
+reload: '&e(!) Configs reloaded.'
+open-learn: '&e(!) Learn menu opened %player%.'
+buy-move-item: '&e(!) You buy %move% to %pokemon% for x%amount% rare candy.'
+buy-move-currency: '&e(!) You buy %move% to %pokemon% for %amount% pokedollars.'
+buy-move-free: '&e(!) You buy %move% to %pokemon% for free.'
+not-items: '&c(!) You need x%amount% candy to move.'
+not-currency: '&c(!) You need %amount% pokedollars to move.'
+not-pokemon: '&c(!) The pokemon you selected is not on your team.'
+already-move: '&c(!) The pokemon %pokemon% already %move% move.'
+not-valid-item: '&c(!) The item specified in the configuration is incorrect or does not exist, please inform the administration about it.'
+error: '&c(!) Error. Try again.'
 ```
