@@ -14,3 +14,54 @@ tutor-move-price: 16 # Number of items per attack type.
 transfer-move-price: 16 # Number of items per attack type.
 egg-move-price: 32 # Number of items per attack type.
 ```
+
+### Example gui config
+
+```
+localized-name-moves: true
+filler-choice-pokemon-u-i: true
+filler-choice-moves-u-i: true
+filler-sure-u-i: true
+information-u-i: true
+filler-item: minecraft:white_stained_glass_pane:0
+empty-pokemon-item: pixelmon:poke_ball
+previous-page-item: minecraft:arrow:0
+next-page-item: minecraft:arrow:0
+back-item: minecraft:red_stained_glass_pane:0
+accept-item: minecraft:lime_stained_glass_pane:0
+coming-item: minecraft:paper:0
+cancel-item: minecraft:red_stained_glass_pane:0
+information-item: minecraft:paper:0
+filter-item: minecraft:hopper
+search-item: minecraft:compass
+select-pokemon-title: Select pokemon
+select-move-title: Select move
+accept-title: Are you sure?
+empty-pokemon-name: '&cEmpty Pokemon'
+moves-lore: '&7Moves: '
+move-symbol: '&7» '
+localized-move-name: ' &7(%move%)'
+localized-move-lore: ' &7(%move%)'
+previous-page-name: Previous page
+next-page-name: Next page
+back-name: '&cBack'
+accept-name: '&aAccept'
+cancel-name: '&cCancel'
+type-lore: 'Type: '
+power-lore: 'Power: %amount%'
+accuracy-lore: 'Accuracy: %amount%'
+pp-lore: 'PP: %amount% (%maxAmount%)'
+price-item-lore: 'Price: %amount% rare candy'
+price-currency-lore: 'Price: %amount% pokedollars'
+price-free-lore: 'Price: free'
+information-name: 'Information:'
+information-lore: In this menu you can select a Pokemon that will be equipped with
+    any move available to it of your choice.
+filter-name: Filter
+filter-symbol: '&7» '
+search-name: Search
+search-lore: Left click - search \nRight click - reset
+search-accept-dialogue: Accept
+search-lore-dialogue: Enter the first letters or the name of the move to search. Search
+    does not support translatable names.
+```
