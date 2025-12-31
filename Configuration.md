@@ -91,5 +91,4 @@ error: '&c(!) Error. Try again.'
 item-currency: rare candy
 pixelmon-currency: pokedollars
 impactor-currency: money
-
 ```
