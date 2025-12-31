@@ -1,7 +1,7 @@
 ### Example main config
 
 ```
-use-currency: false # Will pokedollars be used in place of items?
+use-currency: item # Currency type: item, pixelmon, cobblemon, impactor.
 item-price-move: pixelmon:rare_candy # The item that will be used as payment.
 item-strong-tags: true # Will there be strict compliance testing of items?
 hide-already-move: true # Hide already move pokemon?
@@ -51,8 +51,7 @@ type-lore: 'Type: '
 power-lore: 'Power: %amount%'
 accuracy-lore: 'Accuracy: %amount%'
 pp-lore: 'PP: %amount% (%maxAmount%)'
-price-item-lore: 'Price: %amount% rare candy'
-price-currency-lore: 'Price: %amount% pokedollars'
+price-lore: 'Price: %amount% %currency%'
 price-free-lore: 'Price: free'
 information-name: 'Information:'
 information-lore: In this menu you can select a Pokemon that will be equipped with any move available to it of your choice.
@@ -62,6 +61,17 @@ search-name: Search
 search-lore: Left click - search \nRight click - reset
 search-accept-dialogue: Accept
 search-lore-dialogue: Enter the first letters or the name of the move to search. Search does not support translatable names.
+filter-all: All
+filter-level: Level
+filter-t-m-t-r: TM/TR
+filter-h-m: HM
+filter-tutor: Tutor
+filter-transfer: Transfer
+filter-egg: Egg
+item-currency: rare candy
+pixelmon-currency: pokedollars
+impactor-currency: money
+not-valid-currency: '&cType currency - %currency% not supported.'
 ```
 
 ### Example locale config
@@ -69,13 +79,17 @@ search-lore-dialogue: Enter the first letters or the name of the move to search.
 ```
 reload: '&e(!) Configs reloaded.'
 open-learn: '&e(!) Learn menu opened %player%.'
-buy-move-item: '&e(!) You buy %move% to %pokemon% for x%amount% rare candy.'
-buy-move-currency: '&e(!) You buy %move% to %pokemon% for %amount% pokedollars.'
+buy-move: '&e(!) You buy %move% to %pokemon% for %amount% %currency%.'
 buy-move-free: '&e(!) You buy %move% to %pokemon% for free.'
-not-items: '&c(!) You need x%amount% candy to move.'
-not-currency: '&c(!) You need %amount% pokedollars to move.'
+error-reload: '&c(!) Reload error, checking console and fixes config.'
+not-currency: '&c(!) You need %amount% %currency% to move.'
 not-pokemon: '&c(!) The pokemon you selected is not on your team.'
 already-move: '&c(!) The pokemon %pokemon% already %move% move.'
+not-valid-currency: '&c(!) Type currency - %currency% not supported.'
 not-valid-item: '&c(!) The item specified in the configuration is incorrect or does not exist, please inform the administration about it.'
 error: '&c(!) Error. Try again.'
+item-currency: rare candy
+pixelmon-currency: pokedollars
+impactor-currency: money
+
 ```
