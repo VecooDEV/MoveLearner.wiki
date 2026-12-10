@@ -1,7 +1,7 @@
 ### Example main config
 
 ```
-# Currency type: item, pixelmon, impactor.
+# Currency type: item, pixelmon, impactor, cobbledollars.
 currency-type: item
 
 # The item that will be used as payment.
